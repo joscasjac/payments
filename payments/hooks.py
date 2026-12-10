@@ -111,11 +111,9 @@ extend_doctype_class = {"Web Form": "payments.overrides.payment_webform.PaymentW
 # Scheduled Tasks
 # ---------------
 
-scheduler_events = {
-	"all": [
-		"payments.payment_gateways.doctype.razorpay_settings.razorpay_settings.capture_payment",
-	],
-}
+# QuestFlows: the "Payment Gateways" module (Stripe, Razorpay, PayPal, Braintree, GoCardless,
+# Paytm, M-Pesa, Paymob) is removed so Commera, which has its own module of that name, can be
+# installed on the same bench (bwhtech/commera#635). Card payments go through pagos_gt.
 
 # Testing
 # -------
